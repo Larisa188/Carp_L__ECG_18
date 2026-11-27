@@ -5,7 +5,7 @@ in vec3 vColor;
 uniform vec4 uTint;   // nuanta obiectului (alb = culoarea varfurilor ramane neschimbata)
 
 out vec4 FragColor;
-
+//daca cel nou nu copileaza atunci programul nu fi valid, deci nu se va afisa nimic
 void main()
 {
     FragColor = vec4(vColor, 1.0) * uTint;
